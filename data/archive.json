@@ -4518,5 +4518,34 @@
     "funding_size": "$10,000",
     "scrape_error": "403 Client Error: Forbidden for url: https://fellowships.journalism.berkeley.edu/bcsp/",
     "archived_at": "2026-12-07T18:07:09.881065"
+  },
+  {
+    "title": "Audience-Engaged Journalism Grants",
+    "url": "https://gfmd.info/fundings/audience-engaged-journalism-grants-5/",
+    "description": "",
+    "source": "GFMD",
+    "source_url": "https://gfmd.info/fundings/",
+    "type": "Grant",
+    "scraped_at": "2026-08-17T06:39:44.005858",
+    "deadline": "12/10/2026",
+    "organisation": null,
+    "region": "Eastern Europe, Caucasus, and Central Asia",
+    "funding_size": "up to EUR 9,400",
+    "relevance_score": 0,
+    "archived_at": "2026-12-10T21:46:42.845559"
+  },
+  {
+    "title": "Berkeley BCSP Ferriss Fellowship",
+    "url": "https://fellowships.journalism.berkeley.edu/bcsp/",
+    "description": "Unable to fetch current information. Visit https://fellowships.journalism.berkeley.edu/bcsp/ for details.",
+    "eligibility": null,
+    "source": "Berkeley BCSP Ferriss Fellowship",
+    "source_url": "https://fellowships.journalism.berkeley.edu/bcsp/",
+    "type": "fellowship",
+    "scraped_at": "2026-12-10T21:46:16.541666",
+    "deadline": "January 31, 2026",
+    "funding_size": "$10,000",
+    "scrape_error": "403 Client Error: Forbidden for url: https://fellowships.journalism.berkeley.edu/bcsp/",
+    "archived_at": "2026-12-10T21:46:42.845662"
   }
 ]
